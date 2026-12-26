@@ -1,0 +1,33 @@
+{
+  "part": 3,
+  "title": "रात के तीन बजे — PART 3 (हिंदी हॉरर स्टोरी)",
+  "format": { "width": 1080, "height": 1920, "fps": 30, "duration": 60.0 },
+  "audio": { "file": "part3_voiceover.mp3", "voice": "Roger", "fileSeconds": 41.38, "playbackRate": 0.9, "videoEnd": 45.98 },
+  "fadeOut": [57.6, 60.0],
+  "lines": [
+    { "text": "रात के तीन बजे. पार्ट तीन.", "fileStart": 0.16, "fileEnd": 3.0, "videoStart": 0.18, "videoEnd": 3.33 },
+    { "text": "अब मैं तेरे कमरे में हूँ... ये आवाज़ फोन से नहीं, पीछे से आई.", "fileStart": 3.36, "fileEnd": 8.08, "videoStart": 3.73, "videoEnd": 8.98 },
+    { "text": "लड़का मुड़ा. कुर्सी खाली थी.", "fileStart": 8.64, "fileEnd": 10.64, "videoStart": 9.6, "videoEnd": 11.82 },
+    { "text": "सफेद साड़ी वाली औरत अब कमरे के अंदर खड़ी थी.", "fileStart": 11.12, "fileEnd": 14.24, "videoStart": 12.36, "videoEnd": 15.82 },
+    { "text": "उसने धीरे से कहा, तेरा शरीर अब मेरा है.", "fileStart": 14.48, "fileEnd": 18.0, "videoStart": 16.09, "videoEnd": 20.0 },
+    { "text": "लड़का चीखा... पर आवाज़ किसी और के गले से निकली.", "fileStart": 18.48, "fileEnd": 22.08, "videoStart": 20.53, "videoEnd": 24.53 },
+    { "text": "दर्पण में उसका चेहरा नहीं था... सिर्फ सफेद साड़ी.", "fileStart": 22.16, "fileEnd": 25.84, "videoStart": 24.62, "videoEnd": 28.71 },
+    { "text": "फोन की स्क्रीन पर मैसेज आया, अगली रात, ठीक तीन बजे.", "fileStart": 25.92, "fileEnd": 29.76, "videoStart": 28.8, "videoEnd": 33.07 },
+    { "text": "और अगली रात... फोन फिर बजा.", "fileStart": 30.32, "fileEnd": 32.32, "videoStart": 33.69, "videoEnd": 35.91 },
+    { "text": "इस बार स्क्रीन पर तेरा नाम था.", "fileStart": 32.8, "fileEnd": 35.08, "videoStart": 36.44, "videoEnd": 38.98 },
+    { "text": "अगला भाग चाहिए तो कमेंट में पार्ट चार लिखें. और चैनल को फॉलो और सब्सक्राइब करें.", "fileStart": 35.44, "fileEnd": 41.44, "videoStart": 39.38, "videoEnd": 46.04 }
+  ],
+  "scenes": [
+    { "start": 0.0, "end": 3.5, "image": "boy_room.png", "kind": "title" },
+    { "start": 3.45, "end": 9.05, "image": "boy_room.png", "kind": "captions", "captions": ["अब मैं तेरे कमरे में हूँ...", "ये आवाज़ फोन से नहीं, पीछे से आई।"] },
+    { "start": 9.0, "end": 12.15, "image": "boy_peeking.png", "kind": "captions", "captions": ["लड़का मुड़ा...", "कुर्सी खाली थी।"] },
+    { "start": 12.1, "end": 15.95, "image": "window_ghost.png", "kind": "captions", "captions": ["सफेद साड़ी वाली औरत अब कमरे के अंदर खड़ी थी।"] },
+    { "start": 15.9, "end": 20.35, "image": "window_ghost.png", "kind": "captions", "captions": ["उसने धीरे से कहा...", "\"तेरा शरीर अब मेरा है।\""] },
+    { "start": 20.3, "end": 24.7, "image": "boy_room.png", "kind": "captions", "captions": ["लड़का चीखा... पर आवाज़ किसी और के गले से निकली।"] },
+    { "start": 24.65, "end": 28.9, "image": "part3_mirror.png", "kind": "captions", "captions": ["दर्पण में उसका चेहरा नहीं था... सिर्फ सफेद साड़ी।"] },
+    { "start": 28.85, "end": 33.35, "image": "part3_phone.png", "kind": "captions", "captions": ["फोन की स्क्रीन पर मैसेज आया... अगली रात, ठीक तीन बजे।"] },
+    { "start": 33.35, "end": 36.2, "image": "door_knock.png", "kind": "captions", "captions": ["और अगली रात... फोन फिर बजा।"] },
+    { "start": 36.15, "end": 39.3, "image": "part3_phone.png", "kind": "captions+clock", "captions": ["इस बार स्क्रीन पर तेरा नाम था।"], "clock": "03:00" },
+    { "start": 39.2, "end": 60.0, "image": "cta_bg.png", "kind": "end-card", "cta": "PART 4" }
+  ]
+}
